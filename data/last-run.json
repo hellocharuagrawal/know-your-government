@@ -1,17 +1,17 @@
 {
-  "ranAt": "2026-11-30T12:53:17.475Z",
+  "ranAt": "2026-12-01T20:21:18.293Z",
   "results": {
     "partyRepresentation": 41,
     "allianceSeats": {
-      "NDA": 276,
+      "NDA": 275,
       "INDIA": 177,
       "Others": 87
     },
     "chiefs": 2,
     "rajyaSabhaMembers": 244,
     "lokSabhaMembers": 540,
-    "councilOfMinisters": 72,
-    "ministerProfiles": "42/72 fully succeeded"
+    "councilOfMinisters": 71,
+    "ministerProfiles": "42/71 fully succeeded"
   },
   "errors": []
 }
