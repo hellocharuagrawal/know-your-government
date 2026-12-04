@@ -533,11 +533,11 @@
         "position": "Member of the 17th Lok Sabha"
       },
       {
-        "period": "30-05-2019 - present",
+        "period": "30-05-2019 - 09-06-2024",
         "position": "Minister of Parliamentary Affairs"
       },
       {
-        "period": "30-05-2019 - present",
+        "period": "30-05-2019 - 09-06-2024",
         "position": "Minister of Coal"
       },
       {
@@ -848,7 +848,7 @@
     "attendanceCurrentTerm": null,
     "attendanceLoksabha": 18,
     "errors": [
-      "wikipedia match: no DOB match among 10 candidates (7 had a DOB on Wikidata) against anchor 1960-06-15"
+      "wikipedia match: no DOB match among 10 candidates (6 had a DOB on Wikidata) against anchor 1960-06-15"
     ]
   },
   {
@@ -940,7 +940,7 @@
     "attendanceCurrentTerm": null,
     "attendanceLoksabha": 18,
     "errors": [
-      "wikipedia match: no DOB match among 10 candidates (9 had a DOB on Wikidata) against anchor 1956-09-15"
+      "wikipedia match: no DOB match among 10 candidates (10 had a DOB on Wikidata) against anchor 1956-09-15"
     ]
   },
   {
@@ -953,7 +953,7 @@
     "attendanceCurrentTerm": null,
     "attendanceLoksabha": 18,
     "errors": [
-      "wikipedia match: no DOB match among 10 candidates (7 had a DOB on Wikidata) against anchor 1953-12-20"
+      "wikipedia match: no DOB match among 10 candidates (6 had a DOB on Wikidata) against anchor 1953-12-20"
     ]
   },
   {
@@ -1186,7 +1186,7 @@
     "attendanceCurrentTerm": null,
     "attendanceLoksabha": 18,
     "errors": [
-      "wikipedia match: no DOB match among 10 candidates (8 had a DOB on Wikidata) against anchor 1957-02-04"
+      "wikipedia match: no DOB match among 10 candidates (9 had a DOB on Wikidata) against anchor 1957-02-04"
     ]
   },
   {
@@ -1648,7 +1648,7 @@
     "attendanceCurrentTerm": null,
     "attendanceLoksabha": 18,
     "errors": [
-      "wikipedia match: no DOB match among 10 candidates (7 had a DOB on Wikidata) against anchor 1969-10-15"
+      "wikipedia match: no DOB match among 10 candidates (6 had a DOB on Wikidata) against anchor 1969-10-15"
     ]
   },
   {
@@ -1661,7 +1661,7 @@
     "attendanceCurrentTerm": null,
     "attendanceLoksabha": 18,
     "errors": [
-      "wikipedia match: no DOB match among 10 candidates (8 had a DOB on Wikidata) against anchor 1977-07-04"
+      "wikipedia match: no DOB match among 10 candidates (7 had a DOB on Wikidata) against anchor 1977-07-04"
     ]
   },
   {
