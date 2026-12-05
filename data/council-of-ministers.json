@@ -5,7 +5,7 @@
     "ministries": [
       "Ministry of Defence"
     ],
-    "photoUrl": "https://static.india.gov.in/npiprod/uploads/raj_nath_singh_72f5694aa2.jpg",
+    "photoUrl": "https://staticpreprod.india.gov.in/npidev/uploads/raj_nath_singh_72f5694aa2.jpg",
     "house": "loksabha",
     "mpsno": "4268"
   },
@@ -741,7 +741,7 @@
       "Ministry of Textiles",
       "Ministry of External Affairs"
     ],
-    "photoUrl": "https://static.india.gov.in/npiprod/uploads/pabitra_margherita_0de0dccb02.jpg",
+    "photoUrl": "https://staticpreprod.india.gov.in/npidev/uploads/pabitra_margherita_0de0dccb02.jpg",
     "house": "rajyasabha",
     "mpsno": "2510"
   }

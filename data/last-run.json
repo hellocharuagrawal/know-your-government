@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T03:52:14.478Z",
+  "ranAt": "2026-12-05T11:28:05.796Z",
   "results": {
     "partyRepresentation": 41,
     "allianceSeats": {
@@ -11,7 +11,7 @@
     "rajyaSabhaMembers": 244,
     "lokSabhaMembers": 539,
     "councilOfMinisters": 71,
-    "ministerProfiles": "42/71 fully succeeded"
+    "ministerProfiles": "43/71 fully succeeded"
   },
   "errors": []
 }
